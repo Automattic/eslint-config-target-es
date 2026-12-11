@@ -5,10 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [7.0.1-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [7.0.1] - 2026-12-11
 ### Changed
 - Update package dependencies.
 
@@ -140,7 +137,7 @@ Previous versions were licensed GPL v2.0-or-later.
 ### Added
 - Initial release.
 
-[7.0.1-alpha]: https://github.com/Automattic/eslint-config-target-es/compare/7.0.0...7.0.1-alpha
+[7.0.1]: https://github.com/Automattic/eslint-config-target-es/compare/7.0.0...7.0.1
 [7.0.0]: https://github.com/Automattic/eslint-config-target-es/compare/6.0.0...7.0.0
 [6.0.0]: https://github.com/Automattic/eslint-config-target-es/compare/5.0.0...6.0.0
 [5.0.0]: https://github.com/Automattic/eslint-config-target-es/compare/4.0.1...5.0.0
