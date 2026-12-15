@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [7.0.2-alpha] - unreleased
+## [8.0.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Enable new rules from `eslint-plugin-es-x`.
 
 ### Changed
 - Update package dependencies.
@@ -144,7 +147,7 @@ Previous versions were licensed GPL v2.0-or-later.
 ### Added
 - Initial release.
 
-[7.0.2-alpha]: https://github.com/Automattic/eslint-config-target-es/compare/7.0.1...7.0.2-alpha
+[8.0.0-alpha]: https://github.com/Automattic/eslint-config-target-es/compare/7.0.1...8.0.0-alpha
 [7.0.1]: https://github.com/Automattic/eslint-config-target-es/compare/7.0.0...7.0.1
 [7.0.0]: https://github.com/Automattic/eslint-config-target-es/compare/6.0.0...7.0.0
 [6.0.0]: https://github.com/Automattic/eslint-config-target-es/compare/5.0.0...6.0.0
